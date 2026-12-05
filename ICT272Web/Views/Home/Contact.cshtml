@@ -1,0 +1,91 @@
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@{
+    ViewData["Title"] = "Contact Us";
+}
+
+<section style="padding:40px; font-family:Segoe UI, sans-serif; background:#f0f4fa;">
+    <div style="max-width:900px; margin:auto; background:white; padding:35px; border-radius:12px; box-shadow:0 6px 22px rgba(0,0,0,0.12);">
+
+        <!-- HEADER -->
+        <h1 style="text-align:center; color:#1a73e8; margin-bottom:12px;">Contact Us</h1>
+        <p style="text-align:center; color:#666; font-size:1.1rem; margin-bottom:30px;">
+            Have questions? We’re here to help!
+        </p>
+
+        <div style="display:flex; flex-wrap:wrap; gap:25px;">
+
+            <!-- CONTACT FORM -->
+            <div style="flex:2 1 300px;">
+                <h2 style="color:#1a73e8;">Send Us a Message</h2>
+                <form method="post" asp-action="Contact" style="margin-top:15px;">
+
+                    <label style="font-weight:600;">Your Name</label>
+                    <input type="text" name="Name" required
+                           style="width:100%; padding:10px; margin:6px 0 15px; border-radius:6px; border:1px solid #bbb;">
+
+                    <label style="font-weight:600;">Email Address</label>
+                    <input type="email" name="Email" required
+                           style="width:100%; padding:10px; margin:6px 0 15px; border-radius:6px; border:1px solid #bbb;">
+
+                    <label style="font-weight:600;">Subject</label>
+                    <input type="text" name="Subject"
+                           style="width:100%; padding:10px; margin:6px 0 15px; border-radius:6px; border:1px solid #bbb;">
+
+                    <label style="font-weight:600;">Message</label>
+<textarea name="Message" rows="5" required
+          style="width:100%; padding:10px; margin:6px 0 20px; border-radius:6px; border:1px solid #bbb;"></textarea>
+
+                    <button type="submit"
+                            style="background:#1a73e8; color:white; padding:12px 25px; border:none; border-radius:6px; cursor:pointer; font-size:1rem;">
+                        Send Message
+                    </button>
+
+                </form>
+            </div>
+
+            <!-- CONTACT INFORMATION -->
+            <div style="flex:1 1 260px;">
+                <h2 style="color:#1a73e8;">Reach Us</h2>
+
+                <p style="line-height:1.7; color:#333;">
+                    📍 <strong>Address:</strong><br>
+                    123 Main Street, Sydney, NSW 2000
+                </p>
+
+                <p style="line-height:1.7; color:#333;">
+                    📞 <strong>Phone:</strong><br>
+                    +61 400 000 000
+                </p>
+
+                <p style="line-height:1.7; color:#333;">
+                    📧 <strong>Email:</strong><br>
+                    support@yourcompany.com
+                </p>
+
+                <p style="line-height:1.7; color:#333;">
+                    🕒 <strong>Hours:</strong><br>
+                    Mon – Fri: 9:00 AM – 5:00 PM<br>
+                    Sat – Sun: Closed
+                </p>
+
+                <!-- MAP PLACEHOLDER -->
+                <div style="margin-top:20px;">
+                    <iframe width="100%"
+                            height="210"
+                            style="border:0; border-radius:10px;"
+                            loading="lazy"
+                            allowfullscreen
+                            src="https://www.google.com/maps/embed/v1/place?key=YOUR_GOOGLE_MAP_API_KEY&q=Sydney">
+                    </iframe>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
